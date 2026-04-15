@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FinanceTracker/FinanceTracker.vcxproj" Id="24c44079-f8e5-4989-83dd-6dd87e956f33">
+    <Deploy />
+  </Project>
+</Solution>

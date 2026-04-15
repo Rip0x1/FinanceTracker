@@ -1,0 +1,39 @@
+
+
+namespace FinanceTracker
+{
+    runtimeclass FinanceTransaction
+    {
+        FinanceTransaction();
+
+String Description { get; set; };
+Double Amount { get; set; };
+String Type { get; set; };
+String GetFormattedAmount();
+
+String TypeColorName{ get; };
+String GetIcon();
+}
+
+runtimeclass FinanceGroup : Microsoft.UI.Xaml.Data.INotifyPropertyChanged
+{
+    FinanceGroup();
+    String Name { get; set; };
+    String Icon{ get; set; }; 
+    String GetGroupTotal();
+    Windows.Foundation.Collections.IVector<FinanceTransaction> Transactions { get; };
+}
+
+runtimeclass MainViewModel
+{
+    MainViewModel();
+    Windows.Foundation.Collections.IVector<FinanceGroup> Groups { get; };
+}
+
+[default_interface]
+runtimeclass MainWindow : Microsoft.UI.Xaml.Window
+{
+    MainWindow();
+    MainViewModel ViewModel{ get; };
+}
+}
