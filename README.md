@@ -101,3 +101,13 @@
 - **Unpackaged Mode:** Приложение работает без MSIX-контейнера, что позволяет легко переносить его на флешке.
 - **Self-Contained:** Все необходимые библиотеки упакованы рядом с EXE, что минимизирует требования к системе пользователя.
 - **Оптимизация:** Лишние языковые папки автоматически удаляются при сборке для уменьшения веса приложения.
+
+-----
+
+## 🚀 Фото и интерфейс
+<img width="1920" height="1037" alt="{EA10D2F3-4221-4F06-B9B2-8E10200AB2AA}" src="https://github.com/user-attachments/assets/0afcd212-4bf3-483a-9083-8ddb920bf71a" />
+<img width="1920" height="1032" alt="{5792E43B-D79A-4431-93F7-EBDFCAF632C5}" src="https://github.com/user-attachments/assets/6563e9a2-a5bd-4442-a0f8-aee3a382d885" />
+<img width="1920" height="1025" alt="{A663A729-3991-4148-BEDD-9D56F1656457}" src="https://github.com/user-attachments/assets/bd06ce2a-5c2e-4387-a0d3-6d8322966b29" />
+
+
+
